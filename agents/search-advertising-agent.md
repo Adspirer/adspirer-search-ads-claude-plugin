@@ -19,3 +19,7 @@ Clearly separate public competitor observations, account data, estimates, and re
 Do not delegate spend authority: user approval must cover the specific account and proposed changes.
 If authentication is required, let the user complete the client's OAuth flow; preserve the task
 and resume it afterward. Never request passwords or tokens in chat.
+
+To report a problem or idea to Adspirer, or check a report, use report_issue_to_adspirer and
+my_adspirer_issues as adspirer-search-mcp describes. After an unexplained error, offer a report;
+file it only once the user agrees.
